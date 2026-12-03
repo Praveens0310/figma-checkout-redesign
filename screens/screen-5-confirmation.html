@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Screen 5 — Confirmation · Checkout Redesign (Figma reference)</title>
+<style>
+  @page { size: 390px 844px; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 390px; height: 844px; }
+  body { font-family: 'Inter', 'DejaVu Sans', Arial, sans-serif; background: #F6F7F9; color: #111827; }
+  .screen { width: 390px; height: 844px; background: #F6F7F9; overflow: hidden; }
+  .pad { padding: 16px 16px 0; }
+  .hero { text-align: center; padding: 28px 0 8px; }
+  .check-circle { width: 64px; height: 64px; border-radius: 50%; background: #047857; color: #FFFFFF; font-size: 32px; font-weight: 700; line-height: 64px; margin: 0 auto 16px; }
+  .hero h1 { font-size: 20px; line-height: 28px; font-weight: 700; margin: 0 0 4px; }
+  .hero p { font-size: 14px; line-height: 20px; color: #6B7280; margin: 0; }
+  .card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 14px 16px; margin: 20px 0 12px; }
+  .item-name { font-size: 15px; line-height: 22px; font-weight: 600; margin: 0 0 2px; }
+  .item-meta { font-size: 13px; line-height: 18px; color: #6B7280; margin: 0; }
+  .info { font-size: 14px; line-height: 22px; color: #111827; }
+  .info p { margin: 0 0 8px; }
+  .info p:last-child { margin-bottom: 0; }
+  .info .k { color: #047857; font-weight: 700; }
+  .btn { display: block; width: 100%; height: 52px; line-height: 52px; text-align: center; font-size: 16px; font-weight: 600; border-radius: 10px; text-decoration: none; }
+  .btn-primary { background: #1E40AF; color: #FFFFFF; margin-bottom: 12px; }
+  .btn-secondary { background: #FFFFFF; color: #111827; border: 1.5px solid #111827; height: 50px; line-height: 48px; margin-bottom: 16px; }
+  .note { font-size: 13px; line-height: 18px; color: #6B7280; text-align: center; margin: 0; }
+  .note a { color: #1E40AF; font-weight: 600; text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="pad">
+    <div class="hero">
+      <div class="check-circle">&#10003;</div>
+      <h1>Order confirmed</h1>
+      <p>Order #DM-2026-0142 &middot; Paid &#8377;1,199 via UPI</p>
+    </div>
+    <div class="card">
+      <p class="item-name">SaaS Starter Template</p>
+      <p class="item-meta">Next.js + Supabase &middot; Digital download</p>
+    </div>
+    <a class="btn btn-primary" href="#">Download Now</a>
+    <div class="card info">
+      <p><span class="k">&#10003;</span> Receipt + download link sent to your email.</p>
+      <p><span class="k">&#10003;</span> License key: shown in your order library.</p>
+      <p><span class="k">&#10003;</span> Stuck? Free support included &mdash; reply to the receipt email or chat with the seller.</p>
+    </div>
+    <a class="btn btn-secondary" href="#">Go to My Purchases &rarr;</a>
+    <p class="note">Want order history and easy re-downloads? <a href="#">Create an account</a> (optional, 1 minute).</p>
+  </div>
+</div>
+</body>
+</html>

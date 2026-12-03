@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Screen 3 — Checkout details · Checkout Redesign (Figma reference)</title>
+<style>
+  @page { size: 390px 844px; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 390px; height: 844px; }
+  body { font-family: 'Inter', 'DejaVu Sans', Arial, sans-serif; background: #F6F7F9; color: #111827; }
+  .screen { width: 390px; height: 844px; background: #F6F7F9; overflow: hidden; }
+  .appbar { height: 56px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; padding: 0 16px; }
+  .appbar .back { font-size: 15px; font-weight: 600; color: #1E40AF; }
+  .appbar .title { font-size: 17px; font-weight: 700; margin-left: auto; }
+  .pad { padding: 16px 16px 0; }
+  .stepper { display: flex; align-items: flex-start; margin: 4px 0 20px; }
+  .step { flex: 1; text-align: center; position: relative; }
+  .step::before { content: ""; position: absolute; top: 12px; left: -50%; width: 100%; height: 2px; background: #E5E7EB; }
+  .step:first-child::before { display: none; }
+  .step.done::before { background: #047857; }
+  .step .dot { width: 24px; height: 24px; border-radius: 50%; margin: 0 auto 6px; font-size: 12px; font-weight: 700; line-height: 24px; text-align: center; position: relative; background: #FFFFFF; }
+  .step.done .dot { background: #047857; color: #FFFFFF; }
+  .step.current .dot { background: #1E40AF; color: #FFFFFF; box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.15); }
+  .step.todo .dot { border: 2px solid #E5E7EB; color: #9CA3AF; line-height: 20px; }
+  .step .lbl { font-size: 11px; line-height: 14px; color: #6B7280; }
+  .step.current .lbl { color: #111827; font-weight: 600; }
+  h1 { font-size: 20px; line-height: 28px; font-weight: 700; margin: 0 0 6px; }
+  .explainer { font-size: 14px; line-height: 20px; color: #6B7280; margin: 0 0 20px; }
+  .field-label { font-size: 13px; line-height: 18px; font-weight: 600; margin: 0 0 6px; }
+  .field-label .req { color: #DC2626; }
+  .field { height: 48px; border: 1.5px solid #E5E7EB; border-radius: 8px; background: #FFFFFF; padding: 0 12px; font-size: 15px; line-height: 48px; color: #111827; margin-bottom: 16px; }
+  .field.error { border-color: #DC2626; background: #FEF2F2; }
+  .field .ph { color: #9CA3AF; }
+  .field-error { font-size: 13px; line-height: 18px; color: #DC2626; margin: -10px 0 16px; }
+  .card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 14px 16px; margin-bottom: 16px; }
+  .row { display: flex; justify-content: space-between; font-size: 14px; line-height: 20px; padding: 3px 0; }
+  .row.total { border-top: 1px solid #E5E7EB; margin-top: 8px; padding-top: 10px; font-size: 15px; font-weight: 700; }
+  .btn { display: block; width: 100%; height: 52px; line-height: 52px; text-align: center; font-size: 16px; font-weight: 600; border-radius: 10px; text-decoration: none; }
+  .btn-primary { background: #1E40AF; color: #FFFFFF; margin-bottom: 16px; }
+  .note { font-size: 13px; line-height: 18px; color: #6B7280; text-align: center; margin: 0; }
+  .note .box { display: inline-block; width: 14px; height: 14px; border: 1.5px solid #9CA3AF; border-radius: 3px; vertical-align: -2px; margin-right: 4px; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="appbar"><span class="back">&larr; Back to cart</span><span class="title">Checkout &mdash; guest</span></div>
+  <div class="pad">
+    <div class="stepper">
+      <div class="step done"><div class="dot">&#10003;</div><div class="lbl">Product</div></div>
+      <div class="step done"><div class="dot">&#10003;</div><div class="lbl">Cart</div></div>
+      <div class="step current"><div class="dot">3</div><div class="lbl">Details</div></div>
+      <div class="step todo"><div class="dot">4</div><div class="lbl">Payment</div></div>
+      <div class="step todo"><div class="dot">5</div><div class="lbl">Done</div></div>
+    </div>
+    <h1>Checkout &mdash; guest</h1>
+    <p class="explainer">Your download link and receipt go to this email. That&rsquo;s all we need.</p>
+    <p class="field-label">Email address <span class="req">*</span></p>
+    <div class="field error">praveen@gmail</div>
+    <p class="field-error">Enter a valid email &mdash; your download link goes here.</p>
+    <p class="field-label">Phone <span style="color:#6B7280; font-weight:400;">(optional &mdash; for payment issues only)</span></p>
+    <div class="field"><span class="ph">+91 &hellip;</span></div>
+    <div class="card">
+      <div class="row"><span>SaaS Starter Template &times; 1</span><span>&#8377;1,199</span></div>
+      <div class="row total"><span>Total to pay</span><span>&#8377;1,199</span></div>
+    </div>
+    <a class="btn btn-primary" href="#">Continue to Payment &rarr;</a>
+    <p class="note"><span class="box"></span>Create an account after purchase (optional &mdash; for order history and re-downloads). No password needed now.</p>
+  </div>
+</div>
+</body>
+</html>

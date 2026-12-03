@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Screen 2 — Cart · Checkout Redesign (Figma reference)</title>
+<style>
+  @page { size: 390px 844px; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 390px; height: 844px; }
+  body { font-family: 'Inter', 'DejaVu Sans', Arial, sans-serif; background: #F6F7F9; color: #111827; }
+  .screen { width: 390px; height: 844px; background: #F6F7F9; overflow: hidden; }
+  .appbar { height: 56px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; padding: 0 16px; }
+  .appbar .back { font-size: 15px; font-weight: 600; color: #1E40AF; }
+  .appbar .title { font-size: 17px; font-weight: 700; margin-left: auto; }
+  .pad { padding: 16px 16px 0; }
+  h1 { font-size: 20px; line-height: 28px; font-weight: 700; margin: 0 0 16px; }
+  .card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+  .item { display: flex; gap: 12px; }
+  .thumb { width: 64px; height: 64px; border-radius: 8px; background: linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%); border: 1px solid #E5E7EB; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 11px; color: #6B7280; text-align: center; }
+  .item-body { flex: 1; }
+  .item-name { font-size: 15px; line-height: 22px; font-weight: 600; margin: 0 0 2px; }
+  .item-meta { font-size: 13px; line-height: 18px; color: #6B7280; margin: 0 0 6px; }
+  .item-actions { font-size: 13px; line-height: 18px; color: #6B7280; }
+  .item-actions .remove { color: #DC2626; font-weight: 600; }
+  .card h2 { font-size: 15px; line-height: 22px; font-weight: 600; margin: 0 0 10px; }
+  .row { display: flex; justify-content: space-between; font-size: 14px; line-height: 20px; padding: 4px 0; }
+  .row .green { color: #047857; font-weight: 600; }
+  .row.total { border-top: 1px solid #E5E7EB; margin-top: 8px; padding-top: 10px; font-size: 16px; line-height: 24px; font-weight: 700; }
+  .fineprint { font-size: 13px; line-height: 18px; color: #6B7280; margin: 8px 0 0; }
+  .btn { display: block; width: 100%; height: 52px; line-height: 52px; text-align: center; font-size: 16px; font-weight: 600; border-radius: 10px; text-decoration: none; }
+  .btn-primary { background: #1E40AF; color: #FFFFFF; margin-bottom: 12px; }
+  .btn-secondary { background: #FFFFFF; color: #111827; border: 1.5px solid #111827; height: 50px; line-height: 48px; margin-bottom: 16px; }
+  .note { font-size: 13px; line-height: 18px; color: #6B7280; text-align: center; margin: 0; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="appbar"><span class="back">&larr; Continue shopping</span><span class="title">Your cart (1 item)</span></div>
+  <div class="pad">
+    <div class="card">
+      <div class="item">
+        <div class="thumb">Preview</div>
+        <div class="item-body">
+          <p class="item-name">SaaS Starter Template</p>
+          <p class="item-meta">Next.js + Supabase &middot; Digital download</p>
+          <p class="item-actions">Qty: 1 &nbsp;&middot;&nbsp; <span class="remove">Remove</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Order summary</h2>
+      <div class="row"><span>Price</span><span>&#8377;1,499</span></div>
+      <div class="row"><span>Launch offer (20% off)</span><span class="green">&minus; &#8377;300</span></div>
+      <div class="row"><span>Taxes &amp; fees</span><span>&#8377;0 &mdash; none</span></div>
+      <div class="row total"><span>Total to pay</span><span>&#8377;1,199</span></div>
+      <p class="fineprint">This is the final amount. Nothing is added later.</p>
+    </div>
+    <a class="btn btn-primary" href="#">Checkout as Guest &mdash; &#8377;1,199</a>
+    <a class="btn btn-secondary" href="#">Sign in to Checkout</a>
+    <p class="note">No account needed to buy. You can create one after payment if you want order history.</p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Screen 1 — Product · Checkout Redesign (Figma reference)</title>
+<style>
+  @page { size: 390px 844px; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; width: 390px; height: 844px; }
+  body { font-family: 'Inter', 'DejaVu Sans', Arial, sans-serif; background: #F6F7F9; color: #111827; }
+  .screen { width: 390px; height: 844px; background: #F6F7F9; overflow: hidden; }
+  .appbar { height: 56px; background: #FFFFFF; border-bottom: 1px solid #E5E7EB; display: flex; align-items: center; padding: 0 16px; }
+  .appbar .menu { font-size: 20px; line-height: 1; margin-right: 12px; }
+  .appbar .wordmark { font-size: 17px; font-weight: 700; flex: 1; }
+  .appbar .action { font-size: 13px; font-weight: 600; color: #1E40AF; margin-left: 16px; }
+  .hero { height: 188px; margin: 16px 16px 0; border-radius: 12px; background: linear-gradient(135deg, #DBEAFE 0%, #EFF6FF 100%); border: 1px solid #E5E7EB; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .hero .mini { width: 272px; background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 8px; padding: 12px; }
+  .hero .dots { display: flex; gap: 5px; margin-bottom: 10px; }
+  .hero .dots span { width: 8px; height: 8px; border-radius: 50%; background: #E5E7EB; }
+  .hero .dots span:first-child { background: #DC2626; }
+  .hero .dots span:nth-child(2) { background: #D97706; }
+  .hero .dots span:nth-child(3) { background: #047857; }
+  .hero .bar { height: 9px; border-radius: 4px; background: #E5E7EB; margin: 7px 0; }
+  .hero .bar.w70 { width: 70%; } .hero .bar.w45 { width: 45%; } .hero .bar.w85 { width: 85%; }
+  .hero .cap { font-size: 12px; color: #6B7280; margin-top: 12px; }
+  .pad { padding: 16px 16px 0; }
+  h1 { font-size: 20px; line-height: 28px; font-weight: 700; margin: 0 0 4px; }
+  .seller { font-size: 13px; line-height: 18px; color: #6B7280; margin: 0 0 12px; }
+  .seller .star { color: #D97706; }
+  .price-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 4px; }
+  .price { font-size: 24px; line-height: 30px; font-weight: 700; }
+  .strike { font-size: 14px; color: #9CA3AF; text-decoration: line-through; }
+  .chip { font-size: 12px; font-weight: 600; color: #047857; background: #ECFDF5; border-radius: 999px; padding: 3px 8px; }
+  .meta { font-size: 13px; line-height: 18px; color: #6B7280; margin: 0 0 16px; }
+  .card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+  .card h2 { font-size: 15px; line-height: 22px; font-weight: 600; margin: 0 0 8px; }
+  .check-grid { display: flex; flex-wrap: wrap; gap: 6px 0; }
+  .check-grid span { width: 50%; font-size: 14px; line-height: 20px; }
+  .check-grid .tick { color: #047857; font-weight: 700; }
+  .trust { font-size: 13px; line-height: 20px; color: #6B7280; text-align: center; margin: 0 0 16px; }
+  .trust b { color: #047857; }
+  .btn { display: block; width: 100%; height: 52px; line-height: 52px; text-align: center; font-size: 16px; font-weight: 600; border-radius: 10px; text-decoration: none; }
+  .btn-primary { background: #1E40AF; color: #FFFFFF; margin-bottom: 12px; }
+  .btn-secondary { background: #FFFFFF; color: #111827; border: 1.5px solid #111827; height: 50px; line-height: 48px; margin-bottom: 16px; }
+  .seller-link { display: block; text-align: center; font-size: 14px; font-weight: 600; color: #1E40AF; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="screen">
+  <div class="appbar"><span class="menu">&#9776;</span><span class="wordmark">Digital Marketplace</span><span class="action">Search</span><span class="action">Cart (0)</span></div>
+  <div class="hero">
+    <div class="mini">
+      <div class="dots"><span></span><span></span><span></span></div>
+      <div class="bar w70"></div><div class="bar w85"></div><div class="bar w45"></div>
+    </div>
+    <div class="cap">Product preview &mdash; SaaS Starter Template</div>
+  </div>
+  <div class="pad">
+    <h1>SaaS Starter Template</h1>
+    <p class="seller">Next.js + Supabase &middot; by @sellername &middot; <span class="star">&#9733; 4.8</span> (12 reviews)</p>
+    <div class="price-row"><span class="price">&#8377;1,199</span><span class="strike">&#8377;1,499</span><span class="chip">20% launch offer</span></div>
+    <p class="meta">One-time payment &middot; No extra fees</p>
+    <div class="card">
+      <h2>What&rsquo;s included</h2>
+      <div class="check-grid">
+        <span><span class="tick">&#10003;</span> Full source code</span>
+        <span><span class="tick">&#10003;</span> Setup guide</span>
+        <span><span class="tick">&#10003;</span> Lifetime access</span>
+        <span><span class="tick">&#10003;</span> Free support</span>
+      </div>
+    </div>
+    <p class="trust"><b>&#10003;</b> 100% verified code &nbsp;&middot;&nbsp; <b>&#10003;</b> Original developer &nbsp;&middot;&nbsp; <b>&#10003;</b> Instant delivery</p>
+    <a class="btn btn-primary" href="#">Buy Now &mdash; &#8377;1,199</a>
+    <a class="btn btn-secondary" href="#">Add to Cart</a>
+    <a class="seller-link" href="#">Questions? Chat with the seller &rarr;</a>
+  </div>
+</div>
+</body>
+</html>
